@@ -1,0 +1,22 @@
+{% extends "admin/base.html" %}
+{% load static %}
+
+{% block title %}{{ title }} | Administrador del Proyecto{% endblock %}
+
+{% block extrastyle %}
+{{ block.super }}
+<link rel="stylesheet" href="{% static 'admin-custom.css' %}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+{% endblock %}
+
+{% block branding %}
+<div class="brand-shell">
+    <div class="brand-mark">AP</div>
+    <div class="brand-copy">
+        <h1 id="site-name"><a href="{% url 'admin:index' %}">Administrador del Proyecto</a></h1>
+        <p>Gestion de asistencia y solicitudes</p>
+    </div>
+</div>
+{% endblock %}
+
+{% block nav-global %}{% endblock %}

@@ -1,0 +1,171 @@
+:root {
+    --admin-deep: #0e223d;
+    --admin-mid: #2f5d8a;
+    --admin-soft: #8db8de;
+    --admin-ice: #edf7ff;
+    --admin-line: #c9e0f2;
+    --admin-text: #15304f;
+    --admin-muted: #52708e;
+}
+
+html {
+    color-scheme: light;
+}
+
+:root {
+    --primary: var(--admin-mid);
+    --secondary: var(--admin-soft);
+    --accent: var(--admin-mid);
+    --primary-fg: #ffffff;
+    --body-bg: #f6fbff;
+    --body-fg: var(--admin-text);
+    --header-color: #ffffff;
+    --header-branding-color: #ffffff;
+    --header-bg: #173b63;
+    --header-link-color: #ffffff;
+    --breadcrumbs-bg: #eef6fd;
+    --breadcrumbs-fg: var(--admin-text);
+    --breadcrumbs-link-fg: var(--admin-mid);
+    --link-fg: var(--admin-mid);
+    --link-hover-color: #0e223d;
+    --button-bg: var(--admin-mid);
+    --button-hover-bg: #244a70;
+    --default-button-bg: #7aa9d4;
+    --default-button-hover-bg: #5f94c4;
+    --border-color: rgba(21, 48, 79, 0.12);
+    --hairline-color: rgba(21, 48, 79, 0.08);
+    --darkened-bg: rgba(255, 255, 255, 0.42);
+    --selected-bg: rgba(141, 184, 222, 0.24);
+    --selected-row: rgba(141, 184, 222, 0.16);
+}
+
+[data-theme-toggle],
+.theme-toggle,
+button.theme-toggle {
+    display: none !important;
+}
+
+body {
+    background: var(--body-bg);
+}
+
+#header {
+    background: var(--header-bg);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 10px 26px rgba(23, 59, 99, 0.12);
+}
+
+.brand-shell {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.brand-mark {
+    width: 42px;
+    height: 42px;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    background: linear-gradient(135deg, #8db8de, #ffffff);
+    color: #0e223d;
+    box-shadow: 0 10px 24px rgba(141, 184, 222, 0.25);
+}
+
+.brand-copy h1 {
+    margin: 0;
+    font-size: 1.15rem;
+}
+
+.brand-copy p {
+    margin: 2px 0 0;
+    color: rgba(255, 255, 255, 0.74);
+    font-size: 0.86rem;
+}
+
+div.breadcrumbs {
+    border-bottom: none;
+    box-shadow: 0 6px 18px rgba(23, 59, 99, 0.06);
+}
+
+#container {
+    padding-top: 18px;
+}
+
+#content,
+.module,
+#changelist,
+.inline-group,
+.submit-row,
+#content-related {
+    border-radius: 20px;
+}
+
+#content-main .module,
+#content-related,
+.submit-row,
+.inline-group,
+#changelist .actions,
+#changelist-filter {
+    background: #ffffff;
+    border: 1px solid rgba(201, 224, 242, 0.9);
+    box-shadow: 0 12px 28px rgba(23, 59, 99, 0.06);
+}
+
+.dashboard #content {
+    width: 100%;
+}
+
+.module caption,
+.module h2 {
+    background: linear-gradient(135deg, #2f5d8a, #4f7ca7);
+    color: white;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+}
+
+table thead th {
+    background: #edf5fc;
+}
+
+tr:nth-child(even),
+.row-form-errors {
+    background: #f9fcff;
+}
+
+input,
+textarea,
+select,
+.vTextField,
+.vLargeTextField {
+    border-radius: 12px;
+    border: 1px solid rgba(21, 48, 79, 0.14);
+    background: #ffffff;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #4f7ca7;
+    box-shadow: 0 0 0 3px rgba(141, 184, 222, 0.26);
+}
+
+.button,
+input[type=submit],
+input[type=button],
+.submit-row input,
+a.button {
+    border-radius: 999px;
+}
+
+#changelist-filter h2 {
+    background: transparent;
+    color: var(--admin-text);
+}
+
+#user-tools a:focus,
+#user-tools a:hover {
+    color: #c1e8ff;
+}
